@@ -1,0 +1,84 @@
+/* reset.css — Reinicio básico de estilos */
+
+/* Box sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Márgenes y rellenos */
+html, body, h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+figure, dl, dd, ul, ol, li, fieldset, legend {
+  margin: 0;
+  padding: 0;
+}
+
+/* HTML base */
+html, body {
+  height: 100%;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Medios responsivos */
+img, picture, video, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Listas */
+ul[role="list"], ul, ol {
+  list-style: none;
+}
+
+/* Enlaces */
+a {
+  text-decoration-skip-ink: auto;
+}
+
+/* Formularios */
+input, button, textarea, select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Enfoque accesible */
+:focus {
+  outline: 2px solid Highlight;
+  outline-offset: 2px;
+}
+
+/* Tablas */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Imágenes decorativas */
+img[alt=""], img:not([alt]) {}
+
+/* Preferencia por menos movimiento */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Variables */
+:root {
+  --espaciado: 1rem;
+  --ancho-max: 1200px;
+}
+
+/* Fin */

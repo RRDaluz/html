@@ -1,0 +1,70 @@
+body{ 
+    background-color: green;
+}
+.title{
+     font-family: 'Times New Roman', Times, serif;
+     font-size: 4em;
+}
+
+.logo{
+    width: 1890px;
+    margin: auto;
+    
+}
+
+.cards{
+    font-size: 2.5em;
+    border: 2px solid black;
+    width:fit-content; 
+    padding: 0px 20px 20px 20px;
+    border-radius: 5%;
+    transition: 1s;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    align-items: center;
+}
+
+.imagen{
+    width: 30em;
+}
+
+.cards:hover{
+    background-color: aqua;
+}
+
+#principal{
+     font-size: 8em;
+}
+
+.secciones{
+    display: flex;
+}
+
+.texto-medio{
+    font-size: 3.5em;
+    color: black;
+    text-align: center;
+    
+}
+
+#titulos{
+    
+    width: 70vw;
+    margin: auto;
+    padding: 5em;
+}
+
+#cards-container{
+    
+    width: 95vw;
+    margin: auto;
+    margin-top: 1.5em;
+    border: 5px solid black;
+    border-radius: 1%;
+    padding: 2em;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
